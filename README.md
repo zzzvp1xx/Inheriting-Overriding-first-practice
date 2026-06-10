@@ -1,1 +1,1 @@
-# Exercise 4-  The Kids Are Alright
+The program includes a Kid class that defines a virtual method PrintMessage(). Several child classes inherit from Kid and override this method to provide their own implementations. This shows how inheritance allows shared structure while still enabling customised behaviour in derived classes.
